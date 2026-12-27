@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+body{
+    background: url(./foni.jpg) no-repeat center/cover;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden; /* убирает скрол*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Great Vibes", cursive;
+}
+.card {
+    background: url(./dedmorozi.jpg) no-repeat center/cover;
+    width: 400px;
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 8px 8px 10px rgb(255, 255, 255);
+    color: aliceblue;
+    position: relative;
+    animation: appearCard 1s;
+}
+.card-content {
+    background-color: rgba(96, 65, 65, 0.656);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    animation: appearBlock 1.5s;
+}
+
+h1{
+    font-size: 28px;
+    text-shadow: 2px 4px 4px black;
+    margin: 0;
+}
+p{
+    font-size: 18px;
+    text-shadow: 2px 4px 4px black;
+}
+button{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(220, 48, 48);
+    box-shadow: 8px 8px 10px rgb(29, 29, 29);
+    transition: 0.4s ease;
+}
+button:hover{
+    transform: scale(1.1);
+    background-color: rgb(155, 44, 44);
+}
+
+@keyframes appearBlock{
+    0%{
+        opacity: 0;
+        transform: translateY(100%);
+    }
+    50%{
+        opacity: 0.25; 
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+@keyframes appearCard{
+    0%{
+        opacity: 0;
+    }
+    25%{
+        color: red;
+    }
+    50%{
+        opacity: 0.5;
+    }
+    100%{
+        opacity: 1;
+    }
+}
